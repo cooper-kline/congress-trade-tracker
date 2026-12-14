@@ -2,7 +2,7 @@
 
 A Python tool that follows the publicly disclosed stock trades of members of the U.S. Congress, estimates how their portfolios have performed, and compares each one to the S&P 500. The results go into an Excel report with summary tables and one chart per person.
 
-![Excel report summary](docs/reportss.png)
+![Excel report summary](docs/excel%20report%20example.png)
 
 ## What it does
 
@@ -15,7 +15,7 @@ A Python tool that follows the publicly disclosed stock trades of members of the
   - a weekly line chart for each person covering the past year, against the S&P 500
   - tables of new trades and each person's most recent purchases and sales
 
-<p align="center"><img src="docs/graphss.png" alt="Gilbert Cisneros vs. S&amp;P 500 chart" width="600"></p>
+<p align="center"><img src="docs/close-up%20graph%20example.png" alt="Gilbert Cisneros vs. S&amp;P 500 chart" width="600"></p>
 
 ## Getting started
 
@@ -53,7 +53,7 @@ The free tier allows 100 requests a day and returns about the last three months 
 | `watchlist.json` | The people being tracked: Nancy Pelosi, Daniel Meuser, Gilbert Cisneros and Tim Moore |
 | `seen_trades.json` | IDs of trades already processed (created automatically) |
 | `portfolio_report.xlsx` | The Excel report (rewritten on every run) |
-| [`docs/documentation 4.pdf`](docs/documentation%204.pdf) | Full user's manual with a troubleshooting guide |
+| [`docs/user manual.pdf`](docs/user%20manual.pdf) | Full user's manual with a troubleshooting guide |
 
 ## Limitations
 
